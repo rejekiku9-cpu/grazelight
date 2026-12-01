@@ -1,0 +1,2 @@
+note: this kit copy is level 80 and https://make.fun is at level 91: a current kit reads, bundles or sends what this copy cannot. Download it again, from the directory that holds best-arcade-game-20261201-2000-kit/: curl -sSL "https://make.fun/c/best-arcade-game-20261201-2000/kit" | tar xz
+makefun anchor afd19160d54bd9f2678a57a3ca5a500a4ada2dab round 34450620

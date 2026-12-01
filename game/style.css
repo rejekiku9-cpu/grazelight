@@ -1,0 +1,50 @@
+/* GRAZELIGHT — the page is only a letterbox for the 1280x720 stage. */
+
+:root {
+  color-scheme: dark;
+  background: #02040a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 40%, #071120 0%, #02040a 62%, #000000 100%);
+}
+
+body {
+  display: grid;
+  place-items: center;
+  font-family: ui-monospace, "SF Mono", "Roboto Mono", Menlo, Consolas, monospace;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: none;
+}
+
+#frame {
+  position: relative;
+  width: min(100vw, calc(100vh * 16 / 9));
+  aspect-ratio: 16 / 9;
+  filter: drop-shadow(0 0 90px rgba(70, 230, 255, 0.06));
+}
+
+#stage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #03050c;
+  border-radius: 2px;
+  cursor: crosshair;
+  image-rendering: auto;
+}
+
+#stage:focus {
+  outline: none;
+}
